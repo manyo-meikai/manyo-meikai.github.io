@@ -89,7 +89,7 @@ IA  : https://archive.org/download/manyo-meikai/bakugo_1.3_ia.pdf
 
 ## 2. 中大兄の大和三山の歌の別解釈の提案  
 *『高山』を、『かぐやま』ではなく、『たかやま』と読むことによって、
-「全てに整合性が有る結論」を導き、反歌の左注問題と性別論争を解決する。*
+「全てに整合性が有る結論」を導き、反歌の左注問題と性別論争を解決する。*  
 DOI : https://doi.org/10.5281/zenodo.20436448  
 HTML: https://manyo-meikai.github.io/book/sanzan.html  
 PDF : https://manyo-meikai.github.io/book/sanzan_1.3_site.pdf  
