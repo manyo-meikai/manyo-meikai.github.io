@@ -80,43 +80,43 @@ HTML: https://manyo-meikai.github.io/seigo/seigohyou.html
 # 収録論文（電子公開版）
 
 ## 1. 額田王の莫囂圓隣歌の試訓と意訳の提案  
+*『表意兼表音文字』の導入によって難訓を解決し、辞書に基づく試訓と、  
+題詞「温泉」に沿う「詳細」な意訳を、初めて示す。*
 DOI : https://doi.org/10.5281/zenodo.20420427  
 HTML: https://manyo-meikai.github.io/book/bakugo.html  
 PDF : https://manyo-meikai.github.io/book/bakugo_1.3_site.pdf  
 IA  : https://archive.org/download/manyo-meikai/bakugo_1.3_ia.pdf  
-*『表意兼表音文字』の導入によって難訓を解決し、辞書に基づく試訓と、  
-題詞「温泉」に沿う詳細な意訳を初めて示す。*
 
 ## 2. 中大兄の大和三山の歌の別解釈の提案  
+*『高山』を、『かぐやま』ではなく、『たかやま』と読むことによって、
+「全てに整合性が有る結論」を導き、反歌の左注問題と性別論争を解決する。*
 DOI : https://doi.org/10.5281/zenodo.20436448  
 HTML: https://manyo-meikai.github.io/book/sanzan.html  
 PDF : https://manyo-meikai.github.io/book/sanzan_1.3_site.pdf  
 IA  : https://archive.org/download/manyo-meikai/sanzan_1.3_ia.pdf  
-*『高山』を、『かぐやま』ではなく、『たかやま』と読むことによって、
-「全てに整合性が有る結論」を導き、反歌の左注問題と性別論争を解決する。*
 
 ## 3. 額田王と井戸王の三輪山の歌の別解釈の提案  
+*『三輪根麻呂』仮説により、和歌の左注問題を解決する。*
 DOI : https://doi.org/10.5281/zenodo.20439121  
 HTML: https://manyo-meikai.github.io/book/miwa.html  
 PDF : https://manyo-meikai.github.io/book/miwa_1.3_site.pdf  
 IA  : https://archive.org/download/manyo-meikai/miwa_1.3_ia.pdf  
-*『三輪根麻呂』仮説により、和歌の左注問題を解決する。*
 
 ## 4. 高市皇子の三諸の歌の試訓と意訳の提案  
+*字義の訓読を初めて示し、『表意兼表音文字』の導入によって難訓を解決し、  
+題詞「薨(かむさ)り」に沿う「詳細」な意訳を、初めて示す。*
 DOI : https://doi.org/10.5281/zenodo.20457270  
 HTML: https://manyo-meikai.github.io/book/mimoro.html  
 PDF : https://manyo-meikai.github.io/book/mimoro_1.3_site.pdf  
 IA  : https://archive.org/download/manyo-meikai/mimoro_1.3_ia.pdf  
-*字義の訓読を初めて示し、『表意兼表音文字』の導入によって難訓を解決し、  
-題詞「薨(かむさ)り」に沿う詳細な意訳を初めて示す。*
 
 ## 5. 持統天皇の燃火と向南山の歌の試訓と意訳の提案  
+*天武天皇と草壁皇子を天皇陵の雲に喩え、成仏の文脈として、  
+題詞「崩(かむあが)り」に沿う「詳細」な意訳を、初めて示す。*
 DOI : https://doi.org/10.5281/zenodo.20467347  
 HTML: https://manyo-meikai.github.io/book/moyuru.html  
 PDF : https://manyo-meikai.github.io/book/moyuru_0.1_site.pdf  
 IA  :   
-*天武天皇と草壁皇子を天皇陵の雲に喩え、成仏の文脈として、  
-題詞「崩(かむあが)り」に沿う詳細な意訳を初めて示す。*
 
 ---
 
