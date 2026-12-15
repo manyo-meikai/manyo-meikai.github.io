@@ -1,0 +1,38 @@
+# 万葉集難訓歌を明快に解く！ 公式サイト
+
+> 本サイトは、書籍『万葉集難訓歌を明快に解く！』（朝倉慎一 著）の公式紹介サイトおよび関連論文（DOI 付）の公開・管理を目的としています。日本最古の和歌集である万葉集に含まれる難訓歌（読みや解釈が困難とされてきた歌）を対象に、原文・訓読・語義・歴史的背景を照合し、客観的かつ具体的に解釈することを目指します。
+
+- 公式サイト: https://manyo-meikai.github.io/
+- 著者: 朝倉 慎一（アサクラ シンイチ / Shin'ichi Asakura）
+- 著者 ORCID: https://orcid.org/0009-0000-8893-4649
+- 著者 researchmap: https://researchmap.jp/asakura-shinichi
+- ライセンス: © 朝倉慎一 (Shin'ichi ASAKURA) 2025 Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+## 収録論文（電子公開版）
+
+- [1. 額田王の莫囂圓隣歌の試訓と意訳の提案（HTML版）](https://manyo-meikai.github.io/book/bakugo.html): 『表意兼表音文字』の導入によって難訓を解決し、辞書に基づく試訓と、題詞「温泉」に沿う「詳細」な意訳を、初めて示す。（Zenodo DOI: https://doi.org/10.5281/zenodo.20420427 / サイトPDF: https://manyo-meikai.github.io/book/bakugo_1.3_site.pdf / Internet Archive PDF: https://archive.org/download/manyo-meikai/bakugo_1.3_ia.pdf）
+- [2. 中大兄の大和三山の歌の別解釈の提案（HTML版）](https://manyo-meikai.github.io/book/sanzan.html): 『高山』を、『かぐやま』ではなく、『たかやま』と読むことによって、「全てに整合性が有る結論」を導き、反歌の左注問題と性別論争を解決する。（Zenodo DOI: https://doi.org/10.5281/zenodo.20436448 / サイトPDF: https://manyo-meikai.github.io/book/sanzan_1.3_site.pdf / Internet Archive PDF: https://archive.org/download/manyo-meikai/sanzan_1.3_ia.pdf）
+- [3. 額田王と井戸王の三輪山の歌の別解釈の提案（HTML版）](https://manyo-meikai.github.io/book/miwa.html): 『三輪根麻呂』仮説により、和歌の左注問題を解決する。（Zenodo DOI: https://doi.org/10.5281/zenodo.20439121 / サイトPDF: https://manyo-meikai.github.io/book/miwa_1.3_site.pdf / Internet Archive PDF: https://archive.org/download/manyo-meikai/miwa_1.3_ia.pdf）
+- [4. 高市皇子の三諸の歌の試訓と意訳の提案（HTML版）](https://manyo-meikai.github.io/book/mimoro.html): 字義の訓読を初めて示し、『表意兼表音文字』の導入によって難訓を解決し、題詞「薨(かむさ)り」に沿う「詳細」な意訳を、初めて示す。（Zenodo DOI: https://doi.org/10.5281/zenodo.20457270 / サイトPDF: https://manyo-meikai.github.io/book/mimoro_1.3_site.pdf / Internet Archive PDF: https://archive.org/download/manyo-meikai/mimoro_1.3_ia.pdf）
+- [5. 持統天皇の燃火と向南山の歌の試訓と意訳の提案（HTML版）](https://manyo-meikai.github.io/book/moyuru.html): 天武天皇と草壁皇子を天皇陵の雲に喩え、成仏の文脈として、題詞「崩(かむあが)り」に沿う「詳細」な意訳を、初めて示す。（Zenodo DOI: https://doi.org/10.5281/zenodo.20467347 / サイトPDF: https://manyo-meikai.github.io/book/moyuru_0.1_site.pdf / IA: 試し読み版のため未収録）
+
+## 書籍情報・正誤表（紙の書籍）
+
+- [書籍『万葉集難訓歌を明快に解く！』公式サイト](https://manyo-meikai.github.io/): ISBN 978-4-434-36742-7 , C0192
+- [国立国会図書館（初版 第1刷）](https://ndlsearch.ndl.go.jp/books/R100000002-I034340718): 書誌情報（初版 第1刷）
+- [国立国会図書館（初版 第2刷）](https://ndlsearch.ndl.go.jp/books/R100000002-I034955200): 書誌情報（初版 第2刷・誤記訂正と微修正版）
+- [CiNii Books](https://ci.nii.ac.jp/ncid/BD13589490): NCID BD13589490
+- [書誌シート（A4・日本語 / サイトPDF）](https://manyo-meikai.github.io/shosi/shosi-sheet.pdf): 紙の書籍の書誌シート（IAアーカイブ: https://archive.org/download/manyo-meikai/10_shosi-sheet.pdf）
+- [書誌シート（Bibliographic PDF sheet / サイトPDF）](https://manyo-meikai.github.io/shosi/bibliographic.pdf): 英語併記書誌シート（IAアーカイブ: https://archive.org/download/manyo-meikai/11_bibliographic.pdf）
+- [正誤表 初版第1刷（HTML版）](https://manyo-meikai.github.io/seigo/seigohyou.html): 初版第1刷の正誤情報（Zenodo DOI: https://doi.org/10.5281/zenodo.20710492）
+
+## 公式参照先・アーカイブ（Canonical Resources）
+
+- [公式サイト Git Repository](https://github.com/manyo-meikai/manyo-meikai.github.io): 本研究成果の公開・管理・長期保存のための一次保管場所（primary repository）
+- [Internet Archive アーカイブ](https://archive.org/details/manyo-meikai): 書籍関連資料および論文PDFの永続アーカイブ（ARK: https://n2t.net/ark:/13960/s29mgncgr4j）
+- [Software Heritage 遺産保管庫](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/manyo-meikai/manyo-meikai.github.io): GitHubリポジトリの永続保存アーカイブ（SWHID: swh:1:dir:878aa263452dea0756e9c745ddc34eb2f9cb1e4c）
+
+## Optional
+
+- [Discussions（自由投稿スペース）](https://github.com/manyo-meikai/manyo-meikai.github.io/discussions/1): 反論・批判・質問・誤植報告・解釈メモ・議論などを自由に投稿できる公式掲示板
+- [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/): 本研究および公開コンテンツのライセンス条件
