@@ -52,8 +52,7 @@ https://n2t.net/ark:/13960/s29mgncgr4j
 
 ## SoftwareHeritage 万葉集難訓歌を明快に解く！
 https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/manyo-meikai/manyo-meikai.github.io  
-swh:1:dir:878aa263452dea0756e9c745ddc34eb2f9cb1e4c  
-
+swh:1:dir:404636f5d169bf698002367ae4d3e6cbf49aeda3;  
 ---
 
 # 著者 Author
